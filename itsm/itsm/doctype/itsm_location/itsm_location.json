@@ -1,0 +1,251 @@
+{
+ "actions": [],
+ "autoname": "field:location_name",
+ "creation": "2024-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "location_details",
+  "location_name",
+  "location_code",
+  "location_type",
+  "column_break_1",
+  "parent_location",
+  "is_active",
+  "is_group",
+  "geographical_section",
+  "region",
+  "country",
+  "column_break_2",
+  "state_province",
+  "city",
+  "address_section",
+  "address_line_1",
+  "address_line_2",
+  "column_break_3",
+  "postal_code",
+  "coordinates",
+  "timezone_section",
+  "timezone",
+  "column_break_4",
+  "working_hours_start",
+  "working_hours_end",
+  "contact_section",
+  "location_manager",
+  "support_email",
+  "column_break_5",
+  "support_phone",
+  "emergency_contact"
+ ],
+ "fields": [
+  {
+   "fieldname": "location_details",
+   "fieldtype": "Section Break",
+   "label": "Location Details"
+  },
+  {
+   "fieldname": "location_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Location Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "location_code",
+   "fieldtype": "Data",
+   "label": "Location Code",
+   "description": "Short code (e.g., NYC, LON, TYO)"
+  },
+  {
+   "fieldname": "location_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Location Type",
+   "options": "Region\nCountry\nState/Province\nCity\nOffice\nBuilding\nFloor\nRoom",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "parent_location",
+   "fieldtype": "Link",
+   "label": "Parent Location",
+   "options": "ITSM Location",
+   "description": "Hierarchical parent (e.g., NYC Office under USA)"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 1
+  },
+  {
+   "fieldname": "is_group",
+   "fieldtype": "Check",
+   "label": "Is Group",
+   "default": 0,
+   "description": "Check if this location contains sub-locations"
+  },
+  {
+   "fieldname": "geographical_section",
+   "fieldtype": "Section Break",
+   "label": "Geographical Information"
+  },
+  {
+   "fieldname": "region",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Region",
+   "options": "\nNorth America\nLatin America\nEurope\nMiddle East\nAfrica\nAsia Pacific"
+  },
+  {
+   "fieldname": "country",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Country",
+   "options": "Country"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "state_province",
+   "fieldtype": "Data",
+   "label": "State/Province"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "City"
+  },
+  {
+   "fieldname": "address_section",
+   "fieldtype": "Section Break",
+   "label": "Address"
+  },
+  {
+   "fieldname": "address_line_1",
+   "fieldtype": "Data",
+   "label": "Address Line 1"
+  },
+  {
+   "fieldname": "address_line_2",
+   "fieldtype": "Data",
+   "label": "Address Line 2"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "postal_code",
+   "fieldtype": "Data",
+   "label": "Postal Code"
+  },
+  {
+   "fieldname": "coordinates",
+   "fieldtype": "Data",
+   "label": "GPS Coordinates",
+   "description": "Lat,Long (e.g., 40.7128,-74.0060)"
+  },
+  {
+   "fieldname": "timezone_section",
+   "fieldtype": "Section Break",
+   "label": "Timezone & Working Hours"
+  },
+  {
+   "fieldname": "timezone",
+   "fieldtype": "Select",
+   "label": "Timezone",
+   "options": "\nAmerica/New_York\nAmerica/Chicago\nAmerica/Denver\nAmerica/Los_Angeles\nAmerica/Sao_Paulo\nAmerica/Mexico_City\nEurope/London\nEurope/Paris\nEurope/Berlin\nEurope/Madrid\nAsia/Dubai\nAsia/Kolkata\nAsia/Singapore\nAsia/Tokyo\nAsia/Shanghai\nAsia/Hong_Kong\nAustralia/Sydney\nPacific/Auckland"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "working_hours_start",
+   "fieldtype": "Time",
+   "label": "Working Hours Start",
+   "default": "09:00:00"
+  },
+  {
+   "fieldname": "working_hours_end",
+   "fieldtype": "Time",
+   "label": "Working Hours End",
+   "default": "17:00:00"
+  },
+  {
+   "fieldname": "contact_section",
+   "fieldtype": "Section Break",
+   "label": "Contact Information"
+  },
+  {
+   "fieldname": "location_manager",
+   "fieldtype": "Link",
+   "label": "Location Manager",
+   "options": "User"
+  },
+  {
+   "fieldname": "support_email",
+   "fieldtype": "Data",
+   "label": "Support Email",
+   "options": "Email"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "support_phone",
+   "fieldtype": "Data",
+   "label": "Support Phone"
+  },
+  {
+   "fieldname": "emergency_contact",
+   "fieldtype": "Data",
+   "label": "Emergency Contact Phone"
+  }
+ ],
+ "links": [],
+ "modified": "2024-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "ITSM",
+ "name": "ITSM Location",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "share": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "tree_view": 1
+}

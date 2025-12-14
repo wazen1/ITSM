@@ -1,0 +1,125 @@
+{
+ "actions": [],
+ "autoname": "field:sla_name",
+ "creation": "2024-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "sla_details",
+  "sla_name",
+  "description",
+  "enabled",
+  "column_break_1",
+  "applies_to",
+  "priority",
+  "response_section",
+  "response_time",
+  "resolution_time",
+  "conditions_section",
+  "condition_category",
+  "condition_priority"
+ ],
+ "fields": [
+  {
+   "fieldname": "sla_details",
+   "fieldtype": "Section Break",
+   "label": "SLA Details"
+  },
+  {
+   "fieldname": "sla_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "SLA Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled",
+   "default": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "applies_to",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Applies To",
+   "options": "ITSM Incident\nITSM Service Request\nITSM Problem\nITSM Change Request",
+   "reqd": 1
+  },
+  {
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "label": "Priority",
+   "options": "Critical\nHigh\nMedium\nLow"
+  },
+  {
+   "fieldname": "response_section",
+   "fieldtype": "Section Break",
+   "label": "Response & Resolution Times"
+  },
+  {
+   "fieldname": "response_time",
+   "fieldtype": "Int",
+   "label": "Response Time (Hours)",
+   "description": "Time to first response"
+  },
+  {
+   "fieldname": "resolution_time",
+   "fieldtype": "Int",
+   "label": "Resolution Time (Hours)",
+   "description": "Time to resolve the issue"
+  },
+  {
+   "fieldname": "conditions_section",
+   "fieldtype": "Section Break",
+   "label": "Conditions"
+  },
+  {
+   "fieldname": "condition_category",
+   "fieldtype": "Select",
+   "label": "Category",
+   "options": "Hardware\nSoftware\nNetwork\nDatabase\nEmail\nAccess\nOther"
+  },
+  {
+   "fieldname": "condition_priority",
+   "fieldtype": "Select",
+   "label": "Priority",
+   "options": "Critical\nHigh\nMedium\nLow"
+  }
+ ],
+ "links": [],
+ "modified": "2024-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "ITSM",
+ "name": "ITSM SLA",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

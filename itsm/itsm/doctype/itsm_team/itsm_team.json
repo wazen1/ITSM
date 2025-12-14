@@ -1,0 +1,86 @@
+{
+ "actions": [],
+ "autoname": "field:team_name",
+ "creation": "2024-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "team_name",
+  "description",
+  "team_lead",
+  "is_active",
+  "location_coverage_section",
+  "primary_location",
+  "coverage_locations"
+ ],
+ "fields": [
+  {
+   "fieldname": "team_name",
+   "fieldtype": "Data",
+   "label": "Team Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "team_lead",
+   "fieldtype": "Link",
+   "label": "Team Lead",
+   "options": "User"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 1
+  },
+  {
+   "fieldname": "location_coverage_section",
+   "fieldtype": "Section Break",
+   "label": "Location Coverage"
+  },
+  {
+   "fieldname": "primary_location",
+   "fieldtype": "Link",
+   "label": "Primary Location",
+   "options": "ITSM Location",
+   "description": "Main location where this team is based"
+  },
+  {
+   "fieldname": "coverage_locations",
+   "fieldtype": "Table",
+   "label": "Coverage Locations",
+   "options": "ITSM Team Location Coverage",
+   "description": "All locations this team provides support for"
+  }
+ ],
+ "links": [],
+ "modified": "2024-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "ITSM",
+ "name": "ITSM Team",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
